@@ -30,5 +30,18 @@
 
 <img width="661" height="148" alt="image" src="https://github.com/user-attachments/assets/c0a17c85-b2b5-4ebd-aedf-77cfc6895cb4" />
 
-9. 
+## 9. Taking Full backup.
 
+<img width="1596" height="747" alt="image" src="https://github.com/user-attachments/assets/139baf9a-0ed7-4ba3-9eb9-02efe76f26d3" />
+
+## 10. Taking backup of EMP table.
+
+<img width="1870" height="636" alt="image" src="https://github.com/user-attachments/assets/0ac1e0a5-889d-441a-a2eb-2a0604321655" />
+
+## 11. Taking backup of schemas.
+
+<img width="1740" height="751" alt="image" src="https://github.com/user-attachments/assets/031e1557-4538-45a9-90fe-41c4e0adfbe4" />
+
+## 12. Taking backup of tablespace.
+
+<img width="1842" height="726" alt="image" src="https://github.com/user-attachments/assets/19dcf2f9-f88f-4609-874e-d310b83c9327" />
