@@ -45,3 +45,7 @@
 ## 12. Taking backup of tablespace.
 
 <img width="1842" height="726" alt="image" src="https://github.com/user-attachments/assets/19dcf2f9-f88f-4609-874e-d310b83c9327" />
+
+## 13. To verify the backup 
+
+<img width="916" height="363" alt="image" src="https://github.com/user-attachments/assets/e7308972-5382-49bf-9f3f-b8eb82b8ac70" />
